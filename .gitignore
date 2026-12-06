@@ -1,0 +1,14 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Data: too large for GitHub, recreated by the scripts
+data/*
+!data/_about_this_folder.txt
+
+# Outputs: keep only the finished map and animation
+output/*
+!output/_about_this_folder.txt
+!output/Lokoja_Confluence_REM_3D.png
+!output/Lokoja_Confluence_flow.mp4
